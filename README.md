@@ -497,8 +497,11 @@ These findings are descriptive and exploratory. They do not establish causation 
 ## Disclaimer
 
 This project is developed strictly for academic, educational and portfolio demonstration purposes.
+
 The dataset and model are historical and have not undergone prospective or clinical validation.
+
 The application must not be used for diagnosis, treatment, triage, discharge decisions or any other real-world clinical decision-making.
+
 Any future clinical application would require appropriate clinical governance, privacy and security controls, external validation, prospective evaluation and relevant regulatory review.
 
 ---
@@ -506,8 +509,11 @@ Any future clinical application would require appropriate clinical governance, p
 ## Author
 
 **Ipsita Rani**
+
 Integrated B.Tech–M.Tech Biotechnology Graduate
+
 **Technical Skills:** SQL | Python | Power BI | Excel | SAS | Machine Learning | Healthcare Analytics
+
 **Areas of Interest:** Healthcare Data Analytics | Data Analytics | Machine Learning | Business Intelligence
 ---
 
