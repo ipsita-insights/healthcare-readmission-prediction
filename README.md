@@ -209,25 +209,31 @@ Developed a four-page interactive Power BI dashboard to present descriptive insi
 - Average Length of Stay
 - Average Medications
 
-**Dashboard Preview**
+## Power BI Dashboard Preview
 
-#### 1. Executive Overview
+The interactive Power BI dashboard provides descriptive insights into hospital readmission patterns across demographic, clinical and hospital utilisation dimensions.
+
+### 1. Cover Page
+
+![Dashboard Cover Page](./01_cover_page.png)
+
+### 2. Executive Overview
 
 Provides an overview of hospital encounters, patient demographics, readmission distribution and age-group patterns.
 
-![Executive Overview](powerbi/dashboard_screenshots/02_executive_overview.png)
+![Executive Overview](./02_executive_overview.png)
 
-#### 2. Clinical Insights
+### 3. Clinical Insights
 
 Explores primary and secondary diagnosis categories, HbA1c and glucose measurement status, insulin usage, medication count and laboratory procedures.
 
-![Clinical Insights](powerbi/dashboard_screenshots/03_clinical_insights.png)
+![Clinical Insights](./03_clinical_insights.png)
 
-#### 3. Hospital Utilization & Readmission Analysis
+### 4. Hospital Utilization & Readmission Analysis
 
 Examines admission types, admission sources, discharge dispositions, hospital stay duration and previous inpatient, outpatient and emergency visits.
 
-![Hospital Utilization](powerbi/dashboard_screenshots/04_hospital_utilization.png)
+![Hospital Utilization](./04_hospital_utilization.png)
 
 The dashboard provides descriptive insights into historical encounter patterns. These associations should not be interpreted as evidence of causation.
 
